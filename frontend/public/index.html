@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автосервис FastFix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Автосервис FastFix</h1>
+    <p>Ремонт и диагностика вашего автомобиля</p>
+</header>
+
+<div class="container">
+    <h2>Форма обращения</h2>
+
+    <form id="feedbackForm">
+        <label>Ваше имя</label>
+        <input type="text" id="name" required>
+
+        <label>Телефон</label>
+        <input type="tel" id="email" required>
+
+        <label>Марка и модель авто</label>
+        <input type="text" id="car" required>
+
+        <label>Описание проблемы</label>
+        <textarea id="message" required></textarea>
+
+        <button type="submit">Отправить заявку</button>
+    </form>
+
+    <div id="result" class="result hidden">
+        <h3>Спасибо! Ваша заявка сохранена.</h3>
+    </div>
+
+    <hr>
+
+    <h2>Сохранённые заявки</h2>
+    <ul id="messagesList"></ul>
+
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
